@@ -31,7 +31,6 @@ Every record must carry one evidence grade / 每条记录必须带一个证据�
 
 - Video content = restate what the author says, graded, never converted into personal advice / 视频内容 = 转述作者说法，标等级，不转化为个人建议。
 - Hot comments = `D` grade, demand signal only / 热门评论 = `D` 级，仅作需求信号。
-- Regulated domains (medical/legal/finance) research is fine, but never converted into personal advice / 受监管领域（医疗/法律/金融等）研究照常做，但不转化为个人建议。
 - Default deliverable is the **product table** (AI-designed lean columns, no irrelevant headers); the 18-column traceability table is generated only on request / 默认交付**产品表**（AI 按主题精简列，无无关表头）；18 列溯源总表仅在需要时生成。
 
 ---
